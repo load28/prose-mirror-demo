@@ -756,6 +756,87 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/prosemirror-commands@npm:^1.3.0":
+  version: 1.3.0
+  resolution: "@types/prosemirror-commands@npm:1.3.0"
+  dependencies:
+    prosemirror-commands: "npm:*"
+  checksum: 10c0/d5ecd29e90483c4a0d3249252b20bbd5a4da63b37aea8bcd444c8ebc5591058ed4de93137e9514b710cbf85351cfb5c6eab88344e30e1d52889253993fe61e5d
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-history@npm:^1.3.0":
+  version: 1.3.0
+  resolution: "@types/prosemirror-history@npm:1.3.0"
+  dependencies:
+    prosemirror-history: "npm:*"
+  checksum: 10c0/47f071df2709f16f1862e6f22a2887a1e58dce8c4f2335dbe62e4181066c9014dcb6e3cd9abb3c210b56dc10c53495dbddcb457ea8fdf4c32506dae2109ebb01
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-keymap@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@types/prosemirror-keymap@npm:1.2.0"
+  dependencies:
+    prosemirror-keymap: "npm:*"
+  checksum: 10c0/13a430314679467798bb1743a59f53bef6ea7e3e85959f68e4dc4ec97326483ca4d21160a4e5ffd2df18c4c987c14fa410a065d780000615bd8fe9e8c5f65825
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-model@npm:^1.17.0":
+  version: 1.17.0
+  resolution: "@types/prosemirror-model@npm:1.17.0"
+  dependencies:
+    prosemirror-model: "npm:*"
+  checksum: 10c0/ffc40a05b6bf02d173dbbfc50ed9e280b9b60e79a2dc53a4fed72cd884c239e5bad150558d52bf301fc46f27b278a163a77325c1129e630166e43cc717624b2a
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-schema-basic@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@types/prosemirror-schema-basic@npm:1.2.0"
+  dependencies:
+    prosemirror-schema-basic: "npm:*"
+  checksum: 10c0/923d32ce165db4e17b9822b21e9fd396af2d03e4aca48ea3b4323d50f112efabacc4cc2e96b1cca82d8efffd42fb7559118ae4bb9f3d0e55fac28c2f3d5fa680
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-schema-list@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@types/prosemirror-schema-list@npm:1.2.0"
+  dependencies:
+    prosemirror-schema-list: "npm:*"
+  checksum: 10c0/140a16da0bf65372b818ab13546205790c726501520055c894929ff4561771a8801e8fce023356981d5497ecee7c5d8a3f0062544e06992c93f3206fb22f0457
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-state@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "@types/prosemirror-state@npm:1.4.0"
+  dependencies:
+    prosemirror-state: "npm:*"
+  checksum: 10c0/58658c72ad6fa88f29633237c936ae57e533b53c6dc7b628e4729ab3be8f639e3fc29ab520a0204f71465c53357add7c4cd4a63d436b73b4530ddc9ee291eef0
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-tables@npm:^0.9.1":
+  version: 0.9.1
+  resolution: "@types/prosemirror-tables@npm:0.9.1"
+  dependencies:
+    prosemirror-tables: "npm:*"
+  checksum: 10c0/c65e160a553d949935f08b741636bc3e23048c4b6aee05814cbb390b039a2af224921862620e843c6902333423aedfd9c61581e8a3fe7f590e6f6b3374227080
+  languageName: node
+  linkType: hard
+
+"@types/prosemirror-view@npm:^1.24.0":
+  version: 1.24.0
+  resolution: "@types/prosemirror-view@npm:1.24.0"
+  dependencies:
+    prosemirror-view: "npm:*"
+  checksum: 10c0/aa03d6da93ed20963e5d38fd1ba6dfe8687f45f9da081572dc3f9a102d31dba79574ae9b01ab01ca9f2cfc406c61051cd57b2a051887f323690553e09ca49ee6
+  languageName: node
+  linkType: hard
+
 "@types/react-dom@npm:^19":
   version: 19.1.9
   resolution: "@types/react-dom@npm:19.1.9"
@@ -3112,6 +3193,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"orderedmap@npm:^2.0.0, orderedmap@npm:^2.1.1":
+  version: 2.1.1
+  resolution: "orderedmap@npm:2.1.1"
+  checksum: 10c0/8d7d266659d1828937046e8b2a7b5f75914e0391db985da0ca75cd2246cccbf6d6f3a0886aa2034da15ee4923e8c45f95f8b588f575f535f0adecdefccc54634
+  languageName: node
+  linkType: hard
+
 "own-keys@npm:^1.0.1":
   version: 1.0.1
   resolution: "own-keys@npm:1.0.1"
@@ -3236,6 +3324,131 @@ __metadata:
     object-assign: "npm:^4.1.1"
     react-is: "npm:^16.13.1"
   checksum: 10c0/59ece7ca2fb9838031d73a48d4becb9a7cc1ed10e610517c7d8f19a1e02fa47f7c27d557d8a5702bec3cfeccddc853579832b43f449e54635803f277b1c78077
+  languageName: node
+  linkType: hard
+
+"prosemirror-commands@npm:*, prosemirror-commands@npm:^1.1.4, prosemirror-commands@npm:^1.7.1":
+  version: 1.7.1
+  resolution: "prosemirror-commands@npm:1.7.1"
+  dependencies:
+    prosemirror-model: "npm:^1.0.0"
+    prosemirror-state: "npm:^1.0.0"
+    prosemirror-transform: "npm:^1.10.2"
+  checksum: 10c0/4884ea7a66b79b51e72bb2ef358284d70e9a071deb4cbfab3dd8ee3449e9a0e34cb391d92f487c013d3716b823fc5568ad5e409a9444b3630ae0b87617c2fca1
+  languageName: node
+  linkType: hard
+
+"prosemirror-history@npm:*, prosemirror-history@npm:^1.4.1":
+  version: 1.4.1
+  resolution: "prosemirror-history@npm:1.4.1"
+  dependencies:
+    prosemirror-state: "npm:^1.2.2"
+    prosemirror-transform: "npm:^1.0.0"
+    prosemirror-view: "npm:^1.31.0"
+    rope-sequence: "npm:^1.3.0"
+  checksum: 10c0/fd2dfae5fb956a8710bb1a4131e9b6d8b92e846bf88fa643bc59ba595c8a835f6695574d5e33bcea9a6e7fbf2eafc7c1b1003abf11326e8571e196cd0f16dcd8
+  languageName: node
+  linkType: hard
+
+"prosemirror-image-plugin@npm:^2.10.0":
+  version: 2.10.0
+  resolution: "prosemirror-image-plugin@npm:2.10.0"
+  dependencies:
+    orderedmap: "npm:^2.1.1"
+    prosemirror-commands: "npm:^1.1.4"
+    prosemirror-model: "npm:^1.11.0"
+    prosemirror-state: "npm:^1.3.3"
+    prosemirror-transform: "npm:^1.7.5"
+    prosemirror-view: "npm:^1.15.5"
+  peerDependencies:
+    prosemirror-commands: ^1.1.4
+    prosemirror-model: ^1.11.0
+    prosemirror-state: ^1.3.3
+    prosemirror-view: ^1.15.5
+  checksum: 10c0/1fed299eda4edfa175ff58eb9a260e1196e60418f241871ebb70c3147534555103e2489f75f8a36563219b884cd7abceb7b089623885c2dbd27240d825e7e368
+  languageName: node
+  linkType: hard
+
+"prosemirror-keymap@npm:*, prosemirror-keymap@npm:^1.2.2, prosemirror-keymap@npm:^1.2.3":
+  version: 1.2.3
+  resolution: "prosemirror-keymap@npm:1.2.3"
+  dependencies:
+    prosemirror-state: "npm:^1.0.0"
+    w3c-keyname: "npm:^2.2.0"
+  checksum: 10c0/0ec2f8bd9b608d0e6a0cdab1d66f9a6b41edcff0239b32ccca1018a0733e52448e4758218a2d472fb8c33c1609426dc6bad4944b28c1c3d509a83201a23035e9
+  languageName: node
+  linkType: hard
+
+"prosemirror-model@npm:*, prosemirror-model@npm:^1.0.0, prosemirror-model@npm:^1.11.0, prosemirror-model@npm:^1.20.0, prosemirror-model@npm:^1.21.0, prosemirror-model@npm:^1.25.0, prosemirror-model@npm:^1.25.3":
+  version: 1.25.3
+  resolution: "prosemirror-model@npm:1.25.3"
+  dependencies:
+    orderedmap: "npm:^2.0.0"
+  checksum: 10c0/459810fb36b470b6344858b8ae5c9c2983b16a2a966a45792ba72efd9bbbfae9035a37ce14e74883c97e4a9d42a21b93f6d0fb56aa999e0c58f5f24070f65c40
+  languageName: node
+  linkType: hard
+
+"prosemirror-schema-basic@npm:*, prosemirror-schema-basic@npm:^1.2.4":
+  version: 1.2.4
+  resolution: "prosemirror-schema-basic@npm:1.2.4"
+  dependencies:
+    prosemirror-model: "npm:^1.25.0"
+  checksum: 10c0/cd86f88a5eb51ab5459aa91e6824e73ec15b0f1546fee89be7826663663ef11eefaacacda5a14c43b4c8d8477fd653642418b9c7d485bb92e323f9b8e7607a78
+  languageName: node
+  linkType: hard
+
+"prosemirror-schema-list@npm:*, prosemirror-schema-list@npm:^1.5.1":
+  version: 1.5.1
+  resolution: "prosemirror-schema-list@npm:1.5.1"
+  dependencies:
+    prosemirror-model: "npm:^1.0.0"
+    prosemirror-state: "npm:^1.0.0"
+    prosemirror-transform: "npm:^1.7.3"
+  checksum: 10c0/e6fd27446bc90556a9797f6ca0cb54e7db53cc7c20fbf633b7d0f4709c45accfa2f3a0f6575fe47aa83cb75781a9b773198d236a44db9d8eef2802a1501e4301
+  languageName: node
+  linkType: hard
+
+"prosemirror-state@npm:*, prosemirror-state@npm:^1.0.0, prosemirror-state@npm:^1.2.2, prosemirror-state@npm:^1.3.3, prosemirror-state@npm:^1.4.3":
+  version: 1.4.3
+  resolution: "prosemirror-state@npm:1.4.3"
+  dependencies:
+    prosemirror-model: "npm:^1.0.0"
+    prosemirror-transform: "npm:^1.0.0"
+    prosemirror-view: "npm:^1.27.0"
+  checksum: 10c0/e34dc9b1a6b23c23265569b2c246aaef4a61353a5fd33e933b62528917603382271d9f7d5212094e8928dee9bb4827e25a583104d43745e6ab3b8cbde12170f5
+  languageName: node
+  linkType: hard
+
+"prosemirror-tables@npm:*, prosemirror-tables@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "prosemirror-tables@npm:1.8.1"
+  dependencies:
+    prosemirror-keymap: "npm:^1.2.2"
+    prosemirror-model: "npm:^1.25.0"
+    prosemirror-state: "npm:^1.4.3"
+    prosemirror-transform: "npm:^1.10.3"
+    prosemirror-view: "npm:^1.39.1"
+  checksum: 10c0/99f382d552543fe5b190454717deff2da283dc0effe249059e1e20c48ff69d5d4d704a3cc6692bf7f849ec9e9cc3e4aac62592f6e7e90dd78aa6ab1d835ceec9
+  languageName: node
+  linkType: hard
+
+"prosemirror-transform@npm:^1.0.0, prosemirror-transform@npm:^1.1.0, prosemirror-transform@npm:^1.10.2, prosemirror-transform@npm:^1.10.3, prosemirror-transform@npm:^1.7.3, prosemirror-transform@npm:^1.7.5":
+  version: 1.10.4
+  resolution: "prosemirror-transform@npm:1.10.4"
+  dependencies:
+    prosemirror-model: "npm:^1.21.0"
+  checksum: 10c0/01a7b79d8e2bf61b3414f60f8790a19f2cebb85a2050f64594cbff54f62d5c5f56160a66bbfa089462239189b4667952ede738e68b9e154a3505845720230a1c
+  languageName: node
+  linkType: hard
+
+"prosemirror-view@npm:*, prosemirror-view@npm:^1.15.5, prosemirror-view@npm:^1.27.0, prosemirror-view@npm:^1.31.0, prosemirror-view@npm:^1.39.1, prosemirror-view@npm:^1.41.0":
+  version: 1.41.0
+  resolution: "prosemirror-view@npm:1.41.0"
+  dependencies:
+    prosemirror-model: "npm:^1.20.0"
+    prosemirror-state: "npm:^1.0.0"
+    prosemirror-transform: "npm:^1.1.0"
+  checksum: 10c0/32aa615cd6eea24d956ea399a91b21ad7af589c5ba047c30f5be698d377fb345a0b1c16d89409cedf715dacc75bfeb39f3e509f6510626645fb8cf33e7cfd451
   languageName: node
   linkType: hard
 
@@ -3378,6 +3591,13 @@ __metadata:
   version: 1.1.0
   resolution: "reusify@npm:1.1.0"
   checksum: 10c0/4eff0d4a5f9383566c7d7ec437b671cc51b25963bd61bf127c3f3d3f68e44a026d99b8d2f1ad344afff8d278a8fe70a8ea092650a716d22287e8bef7126bb2fa
+  languageName: node
+  linkType: hard
+
+"rope-sequence@npm:^1.3.0":
+  version: 1.3.4
+  resolution: "rope-sequence@npm:1.3.4"
+  checksum: 10c0/caa90be3d7a7cad155fb354a4679a1280dc9819c81bd319542a0d893a64e152284abb9cc1631d4351b328016a8d6c35a48c912234edfaf5173daef44b2e3609b
   languageName: node
   linkType: hard
 
@@ -3822,11 +4042,30 @@ __metadata:
     "@eslint/eslintrc": "npm:^3"
     "@tailwindcss/postcss": "npm:^4"
     "@types/node": "npm:^20"
+    "@types/prosemirror-commands": "npm:^1.3.0"
+    "@types/prosemirror-history": "npm:^1.3.0"
+    "@types/prosemirror-keymap": "npm:^1.2.0"
+    "@types/prosemirror-model": "npm:^1.17.0"
+    "@types/prosemirror-schema-basic": "npm:^1.2.0"
+    "@types/prosemirror-schema-list": "npm:^1.2.0"
+    "@types/prosemirror-state": "npm:^1.4.0"
+    "@types/prosemirror-tables": "npm:^0.9.1"
+    "@types/prosemirror-view": "npm:^1.24.0"
     "@types/react": "npm:^19"
     "@types/react-dom": "npm:^19"
     eslint: "npm:^9"
     eslint-config-next: "npm:15.5.3"
     next: "npm:15.5.3"
+    prosemirror-commands: "npm:^1.7.1"
+    prosemirror-history: "npm:^1.4.1"
+    prosemirror-image-plugin: "npm:^2.10.0"
+    prosemirror-keymap: "npm:^1.2.3"
+    prosemirror-model: "npm:^1.25.3"
+    prosemirror-schema-basic: "npm:^1.2.4"
+    prosemirror-schema-list: "npm:^1.5.1"
+    prosemirror-state: "npm:^1.4.3"
+    prosemirror-tables: "npm:^1.8.1"
+    prosemirror-view: "npm:^1.41.0"
     react: "npm:19.1.0"
     react-dom: "npm:19.1.0"
     tailwindcss: "npm:^4"
@@ -4055,6 +4294,13 @@ __metadata:
   dependencies:
     punycode: "npm:^2.1.0"
   checksum: 10c0/4ef57b45aa820d7ac6496e9208559986c665e49447cb072744c13b66925a362d96dd5a46c4530a6b8e203e5db5fe849369444440cb22ecfc26c679359e5dfa3c
+  languageName: node
+  linkType: hard
+
+"w3c-keyname@npm:^2.2.0":
+  version: 2.2.8
+  resolution: "w3c-keyname@npm:2.2.8"
+  checksum: 10c0/37cf335c90efff31672ebb345577d681e2177f7ff9006a9ad47c68c5a9d265ba4a7b39d6c2599ceea639ca9315584ce4bd9c9fbf7a7217bfb7a599e71943c4c4
   languageName: node
   linkType: hard
 
